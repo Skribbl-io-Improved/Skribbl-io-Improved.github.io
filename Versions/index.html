@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f4f4" />
+    <meta
+      name="description"
+      content="Browse every Skribbl.io Improved release and download older versions."
+    />
+    <title>All Versions | Skribbl.io Improved</title>
+    <link rel="stylesheet" href="../style.css" />
+    <script src="../install-help.js" defer></script>
+    <script src="../versions.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="../" aria-label="Skribbl.io Improved home">
+        <img class="brand-icon" src="../images/icon128.png" alt="" />
+        <span>Skribbl.io Improved</span>
+      </a>
+      <a class="github-link" href="../">
+        <span aria-hidden="true">←</span>
+        Back to downloads
+      </a>
+    </header>
+
+    <main class="versions-main">
+      <div class="versions-heading">
+        <div>
+          <p class="versions-eyebrow">RELEASE ARCHIVE</p>
+          <h1>All versions</h1>
+          <p class="intro">
+            Browse every published release and download its CRX or ZIP.
+          </p>
+        </div>
+      </div>
+      <p class="versions-status" id="versions-status" role="status">
+        Loading releases…
+      </p>
+      <section
+        class="install-help"
+        id="install-help"
+        aria-labelledby="install-title"
+        aria-live="polite"
+        aria-atomic="true"
+        hidden
+      >
+        <h2 id="install-title"></h2>
+        <ol id="install-steps"></ol>
+      </section>
+      <section
+        class="versions-list"
+        id="versions-list"
+        aria-label="Published releases"
+      ></section>
+    </main>
+  </body>
+</html>
